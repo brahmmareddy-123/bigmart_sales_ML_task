@@ -45,6 +45,4 @@ You can deploy this app on:
 * Render
 * Railway
 
----
 
-Made with ❤️ by You
